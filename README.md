@@ -6,7 +6,7 @@
 
 **See what changes your stats, right in Refit.** Refit Inspector shows detailed stats for ships, weapons, ship modules, fighter wings, and your fleet. See the base value, which bonuses and penalties apply, and how the final value is calculated. Click a modifier to see what it does and, when available, where it comes from.
 
-**Game version:** Starsector 0.98.5a-RC9 · **Languages:** English and Russian · **LunaLib:** Optional
+**Game version:** Starsector 0.98.5a-RC9 · **Languages:** English and Russian · To add another language, enter your translation in a new column in Languages/strings.csv.
 
 ## What you can inspect
 
