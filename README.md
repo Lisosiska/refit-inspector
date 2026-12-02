@@ -1,4 +1,4 @@
-# Refit Inspector
+# Refit Inspector — a mod for [Starsector](https://fractalsoftworks.com/)
 
 **English** · [Русский](README.ru.md)
 
@@ -13,7 +13,8 @@
 - **Ships and weapons:** Select a weapon mount on the ship diagram or in the list. See how skills, hullmods, and other modifiers affect range, damage, flux cost, and more.
 - **Ship modules and fighter wings:** Inspect individual modules, fighter loadouts, and flight deck stats.
 - **Fleet stats:** See what contributes to maximum burn, sensor strength and profile, ECM, navigation, and raid strength.
-- **Combat estimates:** Check how supported effects change your stats in specific combat conditions. These estimates are separate from your current refit values. Click a crossed-out modifier to see why it does not apply.
+- **Inactive modifiers:** A crossed-out row shows a modifier that doesn’t apply to the current calculation. Click it to see why.
+- **Combat estimates:** Check how supported effects change your stats in specific combat conditions. These estimates are separate from your current refit values.
 
 The inspector reads the current loadout and fleet from the game, including content from enabled mods. Some scripted effects that only run in combat cannot be broken down in Refit.
 
@@ -24,8 +25,6 @@ The inspector reads the current loadout and fleet from the game, including conte
 3. Enable **Refit Inspector** in the Starsector launcher.
 4. Open **Refit**, select a ship, and click **Refit Inspector**. Its button is next to the `?` button, or below LunaLib’s **Additional Options** when that menu is present.
 
-If you’re upgrading from 0.4.30 or earlier, remove the old `weaponinsight` folder from `mods` and enable the new entry in the launcher. Your language and font size preferences carry over. If you customized `Languages/strings.csv`, keep a copy before removing the old folder.
-
 The inspector is read-only. You can switch the interface language and font size from its toolbar; these preferences are stored separately from your campaign saves.
 
 ## Screenshots
@@ -34,10 +33,23 @@ The inspector is read-only. You can switch the interface language and font size 
 
 ![Pulse Laser range breakdown showing a 15% bonus from Gunnery Implants](assets/weapon-breakdown.png)
 
-<details>
-<summary>Modifier details and fleet stats</summary>
+**Why a bonus doesn’t apply:** On this Lasher, the Integrated Point Defense AI S-mod makes the Light Needler a point-defense weapon. Ballistic Rangefinder’s +100 range bonus no longer applies. Clicking the crossed-out bonus opens this explanation:
 
-**Modifier details:** Click the range bonus to see where it comes from and open the skill in the Codex.
+![Source details explaining why the crossed-out Ballistic Rangefinder bonus does not apply to the Light Needler](assets/inactive-modifier-details.png)
+
+<details>
+<summary>See the crossed-out bonus in the range breakdown</summary>
+
+The elite Point Defense skill still adds +200 to the base range of 700, for a final range of 900.
+
+![Light Needler range breakdown with the Ballistic Rangefinder bonus crossed out](assets/inactive-modifier.png)
+
+</details>
+
+<details>
+<summary>Skill details and fleet stats</summary>
+
+**Skill details:** Click the active Gunnery Implants bonus to see its source and open the skill in the Codex.
 
 ![Gunnery Implants source details with a link to the Codex](assets/modifier-details.png)
 
