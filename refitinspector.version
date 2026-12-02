@@ -1,0 +1,6 @@
+{
+    "modName": "Refit Inspector",
+    "modVersion": {"major": 0, "minor": 4, "patch": "32"},
+    "masterVersionFile": "https://raw.githubusercontent.com/Lisosiska/refit-inspector/main/refitinspector.version",
+    "directDownloadURL": "https://github.com/Lisosiska/refit-inspector/releases/latest/download/RefitInspector.zip"
+}
