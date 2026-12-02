@@ -1,4 +1,4 @@
-# Refit Inspector («Инспектор оснащения») — мод для игры [Starsector](https://fractalsoftworks.com/)
+# Инспектор оснащения — мод для игры [Starsector](https://fractalsoftworks.com/)
 
 [English](README.md) · **Русский**
 
